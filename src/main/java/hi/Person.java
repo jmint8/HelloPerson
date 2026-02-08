@@ -66,7 +66,6 @@ public class Person
 		return "Person: "+ firstName + " " + lastName + ", " + personAge;
 	}
 	
-	
 	public Person makePerson(Person that) throws UnderAgeException
 	{
 		if(this.personAge < 18 | that.personAge < 18)
@@ -76,9 +75,7 @@ public class Person
 		Person child = new Person(this.firstName, that.lastName,0);
 		return child;
 	}
-	
-	
-	
+
 	public static void main(String[] args)
 	{
 		Person c = new Person("Carlos","Alcaraz",22);
@@ -86,7 +83,4 @@ public class Person
 		
 		
 	}
-	
 }
-
-
